@@ -47,4 +47,4 @@ form.addEventListener("submit", (event) => {
 
 renderTasks();
 
-console.log("edito JS")
+console.log("desde feature/contador-tareas")
