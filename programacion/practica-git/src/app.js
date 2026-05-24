@@ -46,3 +46,5 @@ form.addEventListener("submit", (event) => {
 });
 
 renderTasks();
+
+console.log("edito JS")
